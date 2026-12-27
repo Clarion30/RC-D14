@@ -16,9 +16,13 @@ Unsere Senderplatine passt auch in die Graupner D4-8. Damit ist der Umbau nicht 
 
 Über das eigene Webportal lassen sich die Boote und Sender verwalten. Hier ein kurzer Blick auf die Startseiten mit Beispieldaten aus früheren Softwareständen.
 
-| Sender | Empfänger |
-| --- | --- |
-| ![Webportal für die Bootsauswahl – Meine Boote](bilder/webportal-sender.webp) | ![Startseite des LR3-Empfängerportals](bilder/webportal-empfaenger.webp) |
+**Startseite des Senders – Meine Boote**
+
+![Startseite des D14-Webportals mit Bootsspeichern und Modellübersicht](bilder/webportal-sender.webp)
+
+**Startseite des Empfängers**
+
+<img src="bilder/webportal-empfaenger.webp" alt="Startseite des LR3-Empfängerportals" width="390">
 
 ## Die D14 – Umbau der Graupner-Fernsteuerung
 
