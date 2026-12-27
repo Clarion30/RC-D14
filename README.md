@@ -1,12 +1,22 @@
 # RC-D14 – Alte D14, neue Technik
 
-**Graupner D14 und MC-15 umbauen · 2,4-GHz-Fernsteuerung · ESP32-S3 · ESP-NOW · LR3-Empfänger · Schiffsmodellbau**
+**Graupner D14, D4-8 und MC-15 umbauen · 2,4-GHz-Fernsteuerung · ESP32-S3 · ESP-NOW · LR3-Empfänger · Schiffsmodellbau**
 
 Eine alte Graupner D14 muss nicht in der Ecke verstauben. Warum also nicht die gute alte Fernsteuerung behalten und ihr ein neues Innenleben spendieren?
 
 Genau daraus ist RC-D14 entstanden: ein selbst gebautes 2,4-GHz-Funksystem für den Schiffsmodellbau. Sender, Empfänger, Platinen, Software und passende 3D-Druckteile entstehen Stück für Stück auf der Werkbank.
 
 ![Umgebaute Graupner D14 mit OLED, Schaltern und Potis](bilder/d14-sender.webp)
+
+Unsere Senderplatine passt auch in die Graupner D4-8. Damit ist der Umbau nicht nur auf die D14 und MC-15 beschränkt.
+
+## Ein kleiner Blick ins Webportal
+
+Über das eigene Webportal lassen sich die Boote und Sender verwalten. Hier ein kurzer Blick auf die Startseiten mit Beispieldaten aus früheren Softwareständen.
+
+| Sender | Empfänger |
+| --- | --- |
+| ![Webportal für die Bootsauswahl – Meine Boote](bilder/webportal-sender.webp) | ![Startseite des LR3-Empfängerportals](bilder/webportal-empfaenger.webp) |
 
 ## Die D14 – Umbau der Graupner-Fernsteuerung
 
@@ -73,6 +83,10 @@ Nicht alles lässt sich mit einer Platine lösen. Für den Umbau entstehen auch 
 ### OLED-Display: die Einbauteile
 
 Damit das 1,54-Zoll-OLED auch ordentlich im alten Sendergehäuse sitzt, haben wir eine eigene Displayblende mit Hülse und einen Innenrahmen zum Befestigen konstruiert. Die kleine Plexiglasscheibe schützt das Display. Die Teile sind für den 3D-Druck ausgelegt; die Passform für D14 und MC-15 wird am jeweiligen Gehäuse geprüft.
+
+![Eingebautes OLED der Graupner D14 mit Bootsauswahl](bilder/d14-oled-menue.webp)
+
+*Die Bootsauswahl auf dem fertigen Display (früherer Softwarestand mit LR2).*
 
 ![OLED-Displayhalter: Außenblende B29 mit Hülse links und ASA3-Innenrahmen Nr. 2 rechts – direkt aus unseren STL-Modellen gerendert](bilder/oled-einbauteile-3d.webp)
 
