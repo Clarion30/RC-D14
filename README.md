@@ -47,13 +47,17 @@ Das Gehäuse und das vertraute Bediengefühl bleiben. Innen arbeitet ein ESP32-S
 | ![TX V06.2 Hauptschalterplatine im D14-Gehäuse](bilder/d14-hauptschalter.webp) | ![USB-C-Ladebuchse und rote sowie grüne LED](bilder/d14-laden.webp) |
 | ![Hauptschalterplatine beim Einbau](bilder/d14-hauptschalter-einbau.webp) | ![USB-C-Ladebuchse mit eingebauter Blende und Status-LEDs](bilder/d14-usb-c-blende-eingebaut.webp) |
 
-### Senderplatine TX V06.2 – bisheriger Aufbau
+### Senderplatine TX V07.2E – aktueller Entwicklungsstand
+
+Die aktuelle Senderplatine ist die TX V07.2E. Die folgenden Bilder dokumentieren die früheren Versionen.
+
+**TX V06.2 – bisheriger Aufbau**
 
 | Vorderseite | Rückseite |
 | --- | --- |
 | ![Senderplatine Graupner D14 TX V06.2 mit Steckverbindern](bilder/tx-v06-2-vorderseite.webp) | ![Rückseite der Senderplatine TX V06.2](bilder/tx-v06-2-rueckseite.webp) |
 
-So sah ein früherer Platinenentwurf aus (TX V07.1). Mittlerweile ist die Überarbeitung V07.2E entstanden.
+**TX V07.1 – früherer Platinenentwurf**
 
 ![Senderplatine TX V07.1 – Vorder- und Rückseite](bilder/sender-layout-v07-1.webp)
 
