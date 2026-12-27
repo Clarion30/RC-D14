@@ -12,6 +12,10 @@ GitHub nutze ich in erster Linie als mein eigenes Projekttagebuch. Hier halte ic
 
 Unsere Senderplatine passt auch in die Graupner D4-8. Damit ist der Umbau nicht nur auf die D14 und MC-15 beschränkt.
 
+## Was der Sender kann
+
+Bis zu 32 Boote mit eigenen Einstellungen speichern, Servos und Sonderfunktionen steuern sowie Kanäle, Mischer, Schalter, Ebenen, Abläufe und Akkuwarnungen bequem im Webportal einstellen. Das neue System ist für 16 Proportionalkanäle und 24 Schaltfunktionen ausgelegt.
+
 ## Ein kleiner Blick ins Webportal
 
 Über das eigene Webportal lassen sich die Boote und Sender verwalten. Hier ein kurzer Blick auf die Hauptreiter des Senders und die Startseite des Empfängers, mit Beispieldaten aus früheren Softwareständen.
