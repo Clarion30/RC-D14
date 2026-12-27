@@ -14,11 +14,11 @@ Unsere Senderplatine passt auch in die Graupner D4-8. Damit ist der Umbau nicht 
 
 ## Ein kleiner Blick ins Webportal
 
-Über das eigene Webportal lassen sich die Boote und Sender verwalten. Hier ein kurzer Blick auf die Startseiten mit Beispieldaten aus früheren Softwareständen.
+Über das eigene Webportal lassen sich die Boote und Sender verwalten. Hier ein kurzer Blick auf die Hauptreiter des Senders und die Startseite des Empfängers, mit Beispieldaten aus früheren Softwareständen.
 
-**Startseite des Senders – Meine Boote**
+**Hauptreiter im Sender-Webportal**
 
-![Startseite des D14-Webportals mit Bootsspeichern und Modellübersicht](bilder/webportal-sender.webp)
+![Hauptreiter des D14-Webportals: Kanäle, Schalter, Akkus, Mischer, Ebenen, Ausgänge, Abläufe und Anzeige](bilder/webportal-hauptreiter.webp)
 
 **Startseite des Empfängers**
 
