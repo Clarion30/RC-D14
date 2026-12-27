@@ -6,6 +6,8 @@ Eine alte Graupner D14 muss nicht in der Ecke verstauben. Warum also nicht die g
 
 Genau daraus ist RC-D14 entstanden: ein selbst gebautes 2,4-GHz-Funksystem für den Schiffsmodellbau. Sender, Empfänger, Platinen, Software und passende 3D-Druckteile entstehen Stück für Stück auf der Werkbank.
 
+GitHub nutze ich in erster Linie als mein eigenes Projekttagebuch. Hier halte ich fest, was ich gebaut und ausprobiert habe, damit ich später nichts vergesse. Wer sich ebenfalls für den Umbau interessiert, kann hier gerne mitlesen.
+
 ![Umgebaute Graupner D14 mit OLED, Schaltern und Potis](bilder/d14-sender.webp)
 
 Unsere Senderplatine passt auch in die Graupner D4-8. Damit ist der Umbau nicht nur auf die D14 und MC-15 beschränkt.
@@ -35,6 +37,7 @@ Das Gehäuse und das vertraute Bediengefühl bleiben. Innen arbeitet ein ESP32-S
 | Hauptschalterplatine | USB-C-Ladeanschluss mit Status-LEDs |
 | --- | --- |
 | ![TX V06.2 Hauptschalterplatine im D14-Gehäuse](bilder/d14-hauptschalter.webp) | ![USB-C-Ladebuchse und rote sowie grüne LED](bilder/d14-laden.webp) |
+| ![Hauptschalterplatine beim Einbau](bilder/d14-hauptschalter-einbau.webp) | ![USB-C-Ladebuchse mit eingebauter Blende und Status-LEDs](bilder/d14-usb-c-blende-eingebaut.webp) |
 
 ### Senderplatine TX V06.2 – bisheriger Aufbau
 
@@ -78,7 +81,9 @@ Nicht alles lässt sich mit einer Platine lösen. Für den Umbau entstehen auch 
 | --- | --- |
 | ![Gedruckter Akkuhalter mit Akku](bilder/d14-akkuhalter.webp) | ![Konstruktionsansicht USB-C-Blende](bilder/usb-c-blende.webp) |
 
-![Konstruktionsansichten der Quarzabdeckung](bilder/quarzabdeckung.webp)
+### Quarzabdeckung
+
+![3D-Ansicht der Quarzabdeckung](bilder/quarzabdeckung.webp)
 
 ### OLED-Display: die Einbauteile
 
