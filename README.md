@@ -1,6 +1,6 @@
 # RC-D14 – Alte D14, neue Technik
 
-**Graupner D14 / MC-15 Umbau · ESP32-S3 · ESP-NOW · 2,4 GHz · RC-Schiffsmodellbau**
+**Graupner D14 und MC-15 umbauen · 2,4-GHz-Fernsteuerung · ESP32-S3 · ESP-NOW · LR3-Empfänger · Schiffsmodellbau**
 
 Eine alte Graupner D14 muss nicht in der Ecke verstauben. Warum also nicht die gute alte Fernsteuerung behalten und ihr ein neues Innenleben spendieren?
 
@@ -8,7 +8,7 @@ Genau daraus ist RC-D14 entstanden: ein selbst gebautes 2,4-GHz-Funksystem für 
 
 ![Umgebaute Graupner D14 mit OLED, Schaltern und Potis](bilder/d14-sender.webp)
 
-## Die D14
+## Die D14 – Umbau der Graupner-Fernsteuerung
 
 Das Gehäuse und das vertraute Bediengefühl bleiben. Innen arbeitet ein ESP32-S3, und die Verbindung zum Boot läuft über ESP-NOW. Ein kleines OLED zeigt unter anderem die Bootsauswahl, Gasstellung, Akkuspannung und den Verbindungsstatus an.
 
@@ -18,21 +18,39 @@ Das Gehäuse und das vertraute Bediengefühl bleiben. Innen arbeitet ein ESP32-S
 - 1S-Akku, USB-C-Ladeanschluss mit Status-LEDs
 - Selbst konstruierte Halter, Blenden und Abdeckungen aus dem 3D-Drucker
 
-![Innenleben des D14-Prototyps](bilder/d14-innen.webp)
+![Innenleben der Graupner D14 mit eigener Senderplatine, OLED und Akkuhalter](bilder/d14-innen.webp)
 
-![USB-C-Ladeanschluss am Sender](bilder/d14-laden.webp)
+*So sieht der Umbau im Sendergehäuse aus.*
+
+| Hauptschalterplatine | USB-C-Ladeanschluss mit Status-LEDs |
+| --- | --- |
+| ![TX V06.2 Hauptschalterplatine im D14-Gehäuse](bilder/d14-hauptschalter.webp) | ![USB-C-Ladebuchse und rote sowie grüne LED](bilder/d14-laden.webp) |
+
+### Senderplatine TX V06.2 – bisheriger Aufbau
+
+| Vorderseite | Rückseite |
+| --- | --- |
+| ![Senderplatine Graupner D14 TX V06.2 mit Steckverbindern](bilder/tx-v06-2-vorderseite.webp) | ![Rückseite der Senderplatine TX V06.2](bilder/tx-v06-2-rueckseite.webp) |
 
 So sah ein früherer Platinenentwurf aus (TX V07.1). Mittlerweile ist die Überarbeitung V07.2E entstanden.
 
 ![Senderplatine TX V07.1 – Vorder- und Rückseite](bilder/sender-layout-v07-1.webp)
 
-## Der LR3-Empfänger
+## Der LR3-Empfänger – Servos und Schaltfunktionen
 
 Zum Sender gehört natürlich auch der passende Empfänger. Beim Schiffsmodellbau reichen ein paar Servokanäle oft nicht aus: Beleuchtung, Pumpen, Radar, Sound und viele andere Sonderfunktionen möchten ebenfalls geschaltet werden.
 
 Der bisherige Aufbau hat zwölf Servokanäle und zusätzliche Schaltfunktionen. Der neue LR3 W2 R2 ist für 16 Proportionalkanäle und 24 Schaltausgänge ausgelegt. Als Controller kommt ein XIAO ESP32-S3 zum Einsatz. Bei der neuen Hardware geht es auch darum, die Stromversorgung und die Anschlüsse für die vielen Verbraucher übersichtlich auf einer Platine unterzubringen.
 
-![Früherer LR3-Prototyp auf der Werkbank](bilder/lr3-prototyp.webp)
+### Bisheriger Empfänger RX V07.3
+
+Mit zwölf Servokanälen, Nautic-Anschluss und 16 Schaltfunktionen bietet der bisherige Empfänger bereits viele Möglichkeiten für Funktionsmodelle.
+
+| Vorderseite | Rückseite |
+| --- | --- |
+| ![Empfänger RX V07.3 mit ESP32-S3 und Servoanschlüssen](bilder/lr3-prototyp.webp) | ![Rückseite RX V07.3 mit Anschlüssen für 16 Relais](bilder/rx-v07-3-rueckseite.webp) |
+
+![Bisherige Senderplatine TX V06.2 und Empfänger RX V07.3 nebeneinander](bilder/sender-empfaenger-prototyp.webp)
 
 ### Der neue LR3 als 3D-Ansicht
 
