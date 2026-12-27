@@ -77,6 +77,14 @@ Mit zwölf Servokanälen, Nautic-Anschluss und 16 Schaltfunktionen bietet der bi
 
 ![Bisherige Senderplatine TX V06.2 und Empfänger RX V07.3 nebeneinander](bilder/sender-empfaenger-prototyp.webp)
 
+### Auch das alte Nautic-Modul läuft
+
+Das ältere Nautic-Schaltmodul mit Atmel ATmega8 funktioniert an unserem bisherigen Empfänger. Das habe ich bereits ausprobiert – vorhandene Nautic-Module dieses Typs lassen sich also weiterverwenden.
+
+| Nautic-Modul mit ATmega8 | Test am Empfänger |
+| --- | --- |
+| ![Älteres Nautic-Schaltmodul mit Atmel ATmega8](bilder/nautic-atmega8.webp) | ![Nautic-Modul im Testaufbau mit dem RC-D14-Empfänger](bilder/nautic-empfaenger-test.webp) |
+
 ### Der neue LR3 als 3D-Ansicht
 
 ![LR3 W2 R2 – Vorderseite](bilder/lr3-r2-vorderseite.webp)
