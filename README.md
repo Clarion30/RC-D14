@@ -79,7 +79,7 @@ Mit zwölf Servokanälen, Nautic-Anschluss und 16 Schaltfunktionen bietet der bi
 
 ### Auch das alte Nautic-Modul läuft
 
-Das ältere Nautic-Schaltmodul mit Atmel ATmega8 funktioniert an unserem bisherigen Empfänger. Das habe ich bereits ausprobiert – vorhandene Nautic-Module dieses Typs lassen sich also weiterverwenden.
+Das ältere Nautic-Schaltmodul mit Atmel ATmega8 funktioniert auch am Empfänger. Vorhandene Module dieses Typs können weiterverwendet werden.
 
 | Nautic-Modul mit ATmega8 | Test am Empfänger |
 | --- | --- |
